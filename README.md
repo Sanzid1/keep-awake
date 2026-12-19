@@ -33,3 +33,7 @@ This puts `KeepAwake.exe` in a `KeepAwake` folder in your user folder and adds a
 ## How it works
 
 The app calls the Windows function [`SetThreadExecutionState`](https://learn.microsoft.com/windows/win32/api/winbase/nf-winbase-setthreadexecutionstate). It does not change your power settings, and the request ends when the app closes.
+
+## License
+
+[MIT](LICENSE)
